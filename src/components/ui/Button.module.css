@@ -1,0 +1,63 @@
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-pill);
+    font-weight: 600;
+    transition: opacity 0.2s, background-color 0.2s;
+    cursor: pointer;
+    white-space: nowrap;
+    gap: 0.5rem;
+}
+
+/* Variants */
+.primary {
+    background: var(--gradient-main);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(255, 90, 31, 0.25);
+}
+
+.secondary {
+    background: var(--bg-card);
+    color: var(--text-main);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.ghost {
+    background: transparent;
+    color: var(--text-muted);
+}
+
+.ghost:hover {
+    color: var(--primary);
+    background: rgba(0, 0, 0, 0.03);
+}
+
+/* Sizes */
+.sm {
+    height: 32px;
+    padding: 0 16px;
+    font-size: 0.875rem;
+}
+
+.md {
+    height: 48px;
+    padding: 0 24px;
+    font-size: 1rem;
+}
+
+.lg {
+    height: 56px;
+    padding: 0 32px;
+    font-size: 1.125rem;
+}
+
+@media (prefers-color-scheme: dark) {
+    .secondary {
+        border-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .ghost:hover {
+        background: rgba(255, 255, 255, 0.05);
+    }
+}

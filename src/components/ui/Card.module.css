@@ -1,0 +1,13 @@
+.card {
+    background: var(--bg-card);
+    border-radius: var(--radius-card);
+    border: 1px solid var(--border-color, transparent);
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 100%;
+    /* Added */
+    display: flex;
+    /* Added */
+    flex-direction: column;
+    /* Added */
+}

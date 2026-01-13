@@ -1,0 +1,75 @@
+.nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: var(--bg-glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    z-index: 100;
+    padding-bottom: env(safe-area-inset-bottom);
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: var(--nav-height);
+    max-width: 600px;
+    /* Constrain on desktop to look centered/clean */
+    margin: 0 auto;
+}
+
+.link {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    text-decoration: none;
+    height: 100%;
+    position: relative;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.active {
+    color: var(--primary);
+}
+
+.iconWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    position: relative;
+}
+
+.label {
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.indicator {
+    position: absolute;
+    top: -8px;
+    /* Floating above */
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--primary);
+}
+
+@media (min-width: 768px) {
+    .nav {
+        display: none;
+        /* Hide bottom nav on larger screens */
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    .nav {
+        border-top-color: rgba(255, 255, 255, 0.05);
+    }
+}

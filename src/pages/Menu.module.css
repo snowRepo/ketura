@@ -1,0 +1,165 @@
+.container {
+    padding-bottom: 2rem;
+}
+
+.header {
+    padding: 1rem 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-main);
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: var(--text-muted);
+}
+
+.searchStatus {
+    font-size: 0.9rem;
+    color: var(--primary);
+    font-weight: 500;
+    margin-top: 0.5rem;
+}
+
+/* Categories Scroll */
+.categories {
+    margin-bottom: 2rem;
+    overflow: hidden;
+}
+
+.scrollSnap {
+    display: flex;
+    justify-content: center;
+    /* Center the items */
+    gap: 0.75rem;
+    padding: 0 1.25rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 1rem;
+    margin-bottom: -1rem;
+    -webkit-overflow-scrolling: touch;
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+}
+
+.scrollSnap::-webkit-scrollbar {
+    display: none;
+}
+
+.pill {
+    flex: 0 0 auto;
+    padding: 0.5rem 1.25rem;
+    border-radius: var(--radius-pill);
+    background: var(--bg-card);
+    color: var(--text-muted);
+    font-weight: 500;
+    font-size: 0.9rem;
+    border: 1px solid transparent;
+    transition: all 0.2s;
+    scroll-snap-align: start;
+    cursor: pointer;
+}
+
+.activePill {
+    background: var(--primary);
+    color: #fff;
+    box-shadow: var(--shadow-glow);
+}
+
+/* Grid */
+.gridSection {
+    padding: 0 1.25rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Reuse card styles locally for now */
+.foodCard {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border-radius: var(--radius-xl);
+}
+
+.imageWrapper {
+    height: 180px;
+    overflow: hidden;
+    background: #f0f0f0;
+    border-radius: 0;
+    /* Card handles radius */
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.foodCard:hover .image {
+    transform: scale(1.05);
+}
+
+.content {
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.foodTitle {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+    line-height: 1.3;
+}
+
+.rating {
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.desc {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    flex: 1;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    margin-top: auto;
+}
+
+.exploreBtn {
+    border-color: var(--primary);
+    color: var(--primary);
+    font-weight: 600;
+    width: 100%;
+    border-radius: var(--radius-md);
+    transition: all 0.2s;
+}
+
+.exploreBtn:hover {
+    background: var(--primary);
+    color: #fff;
+}
